@@ -1,5 +1,5 @@
-from backend.performance import get_stock_performance
-from backend.fundamentals import get_fundamentals
+from performance import get_stock_performance
+from fundamentals import get_fundamentals
 import numpy as np
 
 

@@ -89,23 +89,23 @@ The system integrates financial data retrieval, machine learning-based forecasti
 ## 📂 Project Structure
 
 ```text
-VIAN-FINSERVE
+AI-Powered-Stock-Market-Analysis-System
 │
-├── app.py
-│
-├── backend
-│   ├── ai_agent.py
-│   ├── ai_analysis.py
-│   ├── comparison.py
-│   ├── currency.py
-│   ├── database.py
-│   ├── fundamentals.py
-│   ├── performance.py
-│   ├── prediction.py
-│   └── trading_signal.py
-│
+├── app.py              Streamlit dashboard
+├── ai_agent.py         Stock question assistant
+├── ai_analysis.py      AI stock explanations
+├── comparison.py       Compare two stocks
+├── currency.py         Currency conversion
+├── database.py         MySQL storage
+├── fundamentals.py     Company fundamentals
+├── performance.py      Returns and volatility
+├── prediction.py       LSTM price forecast
+├── trading_signal.py   Buy / hold / sell signal
+├── main.py             CrewAI analysis script
+├── yahoo_tool.py       Yahoo Finance data for main.py
+├── test_db.py          Database connection check
 ├── requirements.txt
-│
+├── .env.example
 └── README.md
 ```
 

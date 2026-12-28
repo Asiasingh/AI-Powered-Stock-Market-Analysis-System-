@@ -4,7 +4,7 @@ load_dotenv()
 print(">>> main.py started")
 
 from crewai import Agent, Task, Crew, Process
-from tools.yahoo_tool import fetch_financial_data
+from yahoo_tool import fetch_financial_data
 
 # ---------------- FETCH DATA (PURE PYTHON) ---------------- #
 financial_data = fetch_financial_data("AAPL")

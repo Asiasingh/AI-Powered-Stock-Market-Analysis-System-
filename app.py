@@ -1,11 +1,11 @@
 import streamlit as st
-from backend.currency import convert_currency, format_currency
-from backend.performance import get_stock_performance
-from backend.fundamentals import get_fundamentals
-from backend.ai_analysis import get_ai_explanation
-from backend.comparison import compare_assets
-from backend.trading_signal import generate_trading_signal
-from backend.database import (
+from currency import convert_currency, format_currency
+from performance import get_stock_performance
+from fundamentals import get_fundamentals
+from ai_analysis import get_ai_explanation
+from comparison import compare_assets
+from trading_signal import generate_trading_signal
+from database import (
     save_search_history,
     save_ai_report,
     save_asset_comparison,
@@ -15,7 +15,7 @@ from backend.database import (
     get_ai_reports,
     get_predictions
 )
-from backend.prediction import predict_hybrid
+from prediction import predict_hybrid
 import streamlit.components.v1 as components
 import plotly.graph_objects as go
 import numpy as np
@@ -477,7 +477,7 @@ with col2:
     st.metric("Debt to Equity", format_currency(fundamentals.get("Debt to Equity"), currency))
 
 with col3:
-    st.metric("ROE", f"{fundamentals.get('ROE',0)*100:.2f}%")
+    st.metric("ROE", f"{fundamentals['ROE']*100:.2f}%" if fundamentals.get("ROE") is not None else "N/A")
     st.metric("Free Cash Flow", format_currency(fundamentals.get("Free Cash Flow"), currency))
 
 # ---------------- AI EXPLANATION ----------------
