@@ -1,0 +1,12 @@
+streamlit
+yfinance
+numpy
+pandas
+plotly
+requests
+scikit-learn
+tensorflow
+keras
+mysql-connector-python
+python-dotenv
+crewai
